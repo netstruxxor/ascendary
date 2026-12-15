@@ -88,3 +88,11 @@ footer a:hover{color:var(--text)}
 .btn-soon:hover{background:var(--accent-strong)}
 .btn-soon-android{cursor:default;color:var(--muted)}
 .btn-soon-android:hover{border-color:var(--outline)}
+
+/* "New" section */
+.grid-3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.grid-3{grid-template-columns:1fr}}
+.new-badge{display:block;width:fit-content;margin-inline:auto;background:var(--up);color:#0E1525;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:4px 12px;margin-bottom:10px}
+.tools-note{margin-top:22px;padding:16px 20px;border:1px solid var(--outline);border-radius:14px;color:var(--muted);font-size:15px}
+.tools-note b{color:var(--text)}
