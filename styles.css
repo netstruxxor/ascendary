@@ -86,3 +86,5 @@ footer a:hover{color:var(--text)}
 }
 .btn-soon{opacity:.85;cursor:default}
 .btn-soon:hover{background:var(--accent-strong)}
+.btn-soon-android{cursor:default;color:var(--muted)}
+.btn-soon-android:hover{border-color:var(--outline)}
